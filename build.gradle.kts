@@ -10,7 +10,14 @@ android {
 
     defaultConfig {
         applicationId = "com.luma.gallery"
-        minSdk = 26
+compileOptions {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+kotlinOptions {
+    jvmTarget = "17"
+}         minSdk = 26
         targetSdk = 35
         versionCode = 1
         versionName = "1.0"
