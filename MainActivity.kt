@@ -84,7 +84,7 @@ private fun LumaApp() {
         ActivityResultContracts.RequestMultiplePermissions()
     ) { result ->
         permissionGranted = result.values.any { it }
-        if (permissionGranted) photos = loadPhotos()
+        if (permissionGranted) photos = activity.loadPhotos() 
     }
 
     fun refresh() { photos = activity.loadPhotos() }
